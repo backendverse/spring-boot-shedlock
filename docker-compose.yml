@@ -1,0 +1,10 @@
+services:
+  postgres:
+    container_name: docker-spring-postgres
+    image: postgres
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres@123
+      - POSTGRES_DB=shedlock_concept
+    ports:
+      - "5432:5432"
